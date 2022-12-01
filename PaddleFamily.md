@@ -1,8 +1,8 @@
-<details><summary>  飞桨产品矩阵（<b>展开了解更多</b>）</summary><div>
+<details><summary>  <b>飞桨产品矩阵<b>（<b>展开了解更多</b>）</summary><div>
 
 - [**Paddle**](https：//github.com/PaddlePaddle/Paddle)：源于产业实践的开源深度学习框架。
-- [**Models**](https：//github.com/PaddlePaddle/Models)： 产业级特色模型库，包含CV，NLP，Speech，推荐，大模型、科学计算等领域
-- [**PaddleSlim**](https：//github.com/PaddlePaddle/PaddleSlim)： 模型压缩工具库，支持低比特量化、知识蒸馏、稀疏化和模型结构搜索等策略
+- [**Models**](https：//github.com/PaddlePaddle/Models)：产业级特色模型库，包含CV，NLP，Speech，推荐，大模型、科学计算等领域
+- [**PaddleSlim**](https：//github.com/PaddlePaddle/PaddleSlim)：模型压缩工具库，支持低比特量化、知识蒸馏、稀疏化和模型结构搜索等策略
 - [**FastDeploy**](https：//github.com/PaddlePaddle/FastDeploy)：全场景高性能AI推理部署套件，提供开箱即用的云边端部署体验。
 
 
@@ -30,4 +30,31 @@
 
 </div></details>
 
+
+<details><summary>  <b>Projects in PaddlePaddle<b>（<b>For details</b>）</summary><div>
+
+- [**Paddle**](https://github.com/PaddlePaddle/Paddle): PArallel Distributed Deep LEarning framework from industrial practice.
+- [**Models**](https://github.com/PaddlePaddle/Models): officially maintained, supported by PaddlePaddle, including CV, NLP, Speech, Rec, TS, Big Models and so on.
+- [**PaddleSlim**](https://github.com/PaddlePaddle/PaddleSlim): a compression toolkit for CV, NLP, Speech models, improving the hardware resource utilization of AI models.
+- [**FastDeploy**](https://github.com/PaddlePaddle/FastDeploy): an easy-to-use and high performance AI model deployment toolkit for cloud, mobile and edge 
+- [**PaddleClas**](https://github.com/PaddlePaddle/PaddleClas): an Image classification and image recognition toolkit for industry and academia.
+- [**PaddleDetection**](https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.5/README_en.md): an object detection toolkit , supporting object detection, instance segmentation, multiple object tracking and so on
+- [**PaddleSeg**](https://github.com/PaddlePaddle/PaddleSeg): a high-efficient toolkit for image segmentation
+- [**PaddleOCR**](https://github.com/PaddlePaddle/PaddleOCR): an awesome multilingual OCR toolkit
+- [**PaddleGAN**](https://github.com/PaddlePaddle/PaddleGAN): an easy-to-use GAN toolkit, providing high-performance implementation of classic and SOTA GAN models.
+- [**PaddleVideo**](https://github.com/PaddlePaddle/PaddleVideo): an awesome video understanding toolkit
+- [**Paddle3D**](https://github.com/PaddlePaddle/Paddle3D): a 3D object detection toolbox, supporting point-cloud/ monocular/ multi-modal 3D object detection and semantic segmentation.
+- [**PaddleNLP**](https://github.com/PaddlePaddle/PaddleNLP): an easy-to-use NLP library, supporting wide-range of NLP tasks from research to industrial applications.
+- [**PaddleSpeech**](https://github.com/PaddlePaddle/PaddleSpeech): an easy-to-use speech models library
+- [**PaddleTS**](https://github.com/PaddlePaddle/PaddleTS): an awesome and easy-to-use Time Series models library
+- [**PaddleScience**](https://github.com/PaddlePaddle/PaddleScience): an AI for Science toolkit  for solving multi-physics simulation
+- [**PaddleHub**](https://github.com/PaddlePaddle/PaddleHub): an awesome pre-trained models toolkit, providing  400+ models including image, text, audio, video and cross-modal 
+- [**EasyData**](https://github.com/PaddlePaddle/EasyData): an easy-to-use data processing  toolkit
+- [**VisualDL**](https://github.com/PaddlePaddle/VisualDL): a deep learning visualization analysis toolkit
+- [**PaddlePaddle Offical site**](https://www.paddlepaddle.org.cn/en): an open-source deep learning platform originated from industrial practice
+- [**AI Studio**](https://aistudio.baidu.com/aistudio/index?lang=en): offer free GPUs and a huge repository of community content.
+
+
+
+</div></details>
 
