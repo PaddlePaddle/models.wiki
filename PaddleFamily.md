@@ -38,17 +38,17 @@
 - [**PaddleSlim**](https://github.com/PaddlePaddle/PaddleSlim): a compression toolkit for CV, NLP, Speech models, improving the hardware resource utilization of AI models.
 - [**FastDeploy**](https://github.com/PaddlePaddle/FastDeploy): an easy-to-use and high performance AI model deployment toolkit for cloud, mobile and edge 
 - [**PaddleClas**](https://github.com/PaddlePaddle/PaddleClas): an Image classification and image recognition toolkit for industry and academia.
-- [**PaddleDetection**](https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.5/README_en.md): an object detection toolkit , supporting object detection, instance segmentation, multiple object tracking and so on
+- [**PaddleDetection**](https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.5/README_en.md): an object detection toolkit, supporting object detection, instance segmentation and so on
 - [**PaddleSeg**](https://github.com/PaddlePaddle/PaddleSeg): a high-efficient toolkit for image segmentation
 - [**PaddleOCR**](https://github.com/PaddlePaddle/PaddleOCR): an awesome multilingual OCR toolkit
 - [**PaddleGAN**](https://github.com/PaddlePaddle/PaddleGAN): an easy-to-use GAN toolkit, providing high-performance implementation of classic and SOTA GAN models.
 - [**PaddleVideo**](https://github.com/PaddlePaddle/PaddleVideo): an awesome video understanding toolkit
-- [**Paddle3D**](https://github.com/PaddlePaddle/Paddle3D): a 3D object detection toolbox, supporting point-cloud/ monocular/ multi-modal 3D object detection and semantic segmentation.
+- [**Paddle3D**](https://github.com/PaddlePaddle/Paddle3D): a 3D object detection toolbox, supporting point-cloud, monocular and multi-modal
 - [**PaddleNLP**](https://github.com/PaddlePaddle/PaddleNLP): an easy-to-use NLP library, supporting wide-range of NLP tasks from research to industrial applications.
 - [**PaddleSpeech**](https://github.com/PaddlePaddle/PaddleSpeech): an easy-to-use speech models library
 - [**PaddleTS**](https://github.com/PaddlePaddle/PaddleTS): an awesome and easy-to-use Time Series models library
 - [**PaddleScience**](https://github.com/PaddlePaddle/PaddleScience): an AI for Science toolkit  for solving multi-physics simulation
-- [**PaddleHub**](https://github.com/PaddlePaddle/PaddleHub): an awesome pre-trained models toolkit, providing  400+ models including image, text, audio, video and cross-modal 
+- [**PaddleHub**](https://github.com/PaddlePaddle/PaddleHub): an awesome pre-trained models toolkit, providing  400+ models
 - [**EasyData**](https://github.com/PaddlePaddle/EasyData): an easy-to-use data processing  toolkit
 - [**VisualDL**](https://github.com/PaddlePaddle/VisualDL): a deep learning visualization analysis toolkit
 - [**PaddlePaddle Offical site**](https://www.paddlepaddle.org.cn/en): an open-source deep learning platform originated from industrial practice
